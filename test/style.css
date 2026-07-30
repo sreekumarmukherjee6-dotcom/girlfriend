@@ -1,0 +1,683 @@
+/* =========================
+   Happy Girlfriend Day
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff9ecb,#ff5f9e);
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Floating Hearts */
+
+#hearts{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:0;
+}
+
+.heart{
+    position:absolute;
+    bottom:-30px;
+    animation:float linear infinite;
+    opacity:.8;
+}
+
+@keyframes float{
+
+from{
+transform:translateY(0) rotate(0deg);
+opacity:.8;
+}
+
+to{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero h1{
+    font-family:'Great Vibes',cursive;
+    font-size:90px;
+}
+
+.hero h2{
+    font-size:55px;
+    margin-top:10px;
+}
+
+.hero p{
+    margin-top:25px;
+    max-width:650px;
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* Buttons */
+
+.btn,
+#surpriseBtn{
+
+    margin-top:35px;
+    padding:15px 45px;
+    border:none;
+    border-radius:50px;
+    background:white;
+    color:#ff3b83;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+
+}
+
+.btn:hover,
+#surpriseBtn:hover{
+
+transform:scale(1.08);
+
+}
+
+/* Sections */
+
+section{
+
+padding:80px 10%;
+
+}
+
+/* Glass */
+
+.glass{
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(12px);
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+}
+
+.glass h2{
+
+font-size:42px;
+
+margin-bottom:25px;
+
+}
+
+#loveText{
+
+font-size:20px;
+
+line-height:2;
+
+white-space:pre-line;
+
+}
+
+/* Gallery */
+
+.gallery h2{
+
+text-align:center;
+
+font-size:45px;
+
+margin-bottom:40px;
+
+}
+
+.photos{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.photo-card{
+
+background:white;
+
+padding:15px;
+
+border-radius:15px;
+
+color:#ff3b83;
+
+transition:.4s;
+
+}
+
+.photo-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.photo-card img{
+
+width:100%;
+
+height:300px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+}
+
+.photo-card p{
+
+text-align:center;
+
+margin-top:12px;
+
+font-weight:600;
+
+}
+
+/* Timer */
+
+.counter{
+
+text-align:center;
+
+}
+
+.counter h2{
+
+font-size:45px;
+
+}
+
+#timer{
+
+font-size:50px;
+
+margin-top:20px;
+
+font-weight:bold;
+
+}
+
+/* Gift */
+
+.gift{
+
+width:160px;
+
+height:160px;
+
+margin:0 auto 30px;
+
+position:relative;
+
+}
+
+.box{
+
+width:150px;
+
+height:100px;
+
+background:#ff3b83;
+
+position:absolute;
+
+bottom:0;
+
+border-radius:10px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:55px;
+
+}
+
+.lid{
+
+width:170px;
+
+height:30px;
+
+background:white;
+
+position:absolute;
+
+top:40px;
+
+left:-10px;
+
+border-radius:10px;
+
+transition:.8s;
+
+}
+
+.gift.open .lid{
+
+transform:translateY(-80px) rotate(-15deg);
+
+}
+
+/* Hidden Message */
+
+#hiddenMessage{
+
+margin-top:40px;
+
+text-align:center;
+
+animation:fade 1s;
+
+}
+
+#hiddenMessage h2{
+
+font-size:55px;
+
+margin-bottom:20px;
+
+}
+
+#hiddenMessage p{
+
+font-size:22px;
+
+line-height:2;
+
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* Music Button */
+
+#musicBtn{
+
+position:fixed;
+
+right:25px;
+
+bottom:25px;
+
+width:65px;
+
+height:65px;
+
+border:none;
+
+border-radius:50%;
+
+font-size:30px;
+
+cursor:pointer;
+
+background:white;
+
+color:#ff3b83;
+
+box-shadow:0 5px 20px rgba(0,0,0,.2);
+
+}
+
+/* Footer */
+
+footer{
+
+text-align:center;
+
+padding:30px;
+
+background:rgba(255,255,255,.15);
+
+margin-top:50px;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:60px;
+
+}
+
+.hero h2{
+
+font-size:38px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.gallery h2,
+.counter h2{
+
+font-size:34px;
+
+}
+
+#timer{
+
+font-size:34px;
+
+}
+
+}
+.timeline{
+
+    text-align:center;
+
+}
+
+.timeline h2{
+
+    font-size:45px;
+
+    margin-bottom:40px;
+
+}
+
+.timeline-container{
+
+    max-width:800px;
+
+    margin:auto;
+
+}
+
+.timeline-item{
+
+    background:rgba(255,255,255,.2);
+
+    backdrop-filter:blur(10px);
+
+    padding:25px;
+
+    margin:20px 0;
+
+    border-radius:15px;
+
+    transition:.4s;
+
+}
+
+.timeline-item:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.timeline-item h3{
+
+    margin-bottom:10px;
+
+    color:white;
+
+}
+
+.timeline-item p{
+
+    color:white;
+
+    line-height:1.8;
+
+}
+/* ==========================
+   Stars Background
+========================== */
+
+#stars{
+    position:fixed;
+    inset:0;
+    z-index:-2;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.9) 1px, transparent 2px),
+    radial-gradient(circle at 60% 70%, rgba(255,255,255,.8) 1px, transparent 2px),
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,.9) 2px, transparent 3px),
+    radial-gradient(circle at 30% 80%, rgba(255,255,255,.7) 2px, transparent 3px),
+    radial-gradient(circle at 90% 90%, rgba(255,255,255,.9) 1px, transparent 2px);
+    background-size:300px 300px;
+    animation:starsMove 30s linear infinite;
+}
+
+@keyframes starsMove{
+    from{
+        background-position:0 0;
+    }
+    to{
+        background-position:600px 600px;
+    }
+}
+
+/* ==========================
+   Falling Petals
+========================== */
+
+#petals{
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    overflow:hidden;
+    z-index:1;
+}
+
+.petal{
+    position:absolute;
+    top:-40px;
+    font-size:24px;
+    animation:fall linear forwards;
+}
+
+@keyframes fall{
+
+    from{
+        transform:translateY(0) rotate(0deg);
+        opacity:1;
+    }
+
+    to{
+        transform:translateY(110vh) rotate(720deg);
+        opacity:0;
+    }
+
+}
+/* Slideshow */
+
+.slideshow{
+    text-align:center;
+    padding:80px 10%;
+}
+
+.slideshow h2{
+    font-size:45px;
+    margin-bottom:30px;
+}
+
+.slider{
+    width:min(90vw,900px);
+    height:70vh;
+    margin:auto;
+    position:relative;
+    overflow:hidden;
+    border-radius:20px;
+    background:#111;
+}
+
+.slide{
+    position:absolute;
+    inset:0;
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    object-position:center;
+    background:#111;
+    opacity:0;
+    transition:opacity 1s ease;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+.slide.active{
+    opacity:1;
+}
+/* Welcome Screen */
+
+#welcome{
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.85);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:999999;
+
+}
+
+.welcome-box{
+
+    width:90%;
+    max-width:550px;
+
+    background:white;
+
+    color:#ff3b83;
+
+    border-radius:25px;
+
+    padding:40px;
+
+    text-align:center;
+
+}
+
+.welcome-box h1{
+
+    font-family:'Great Vibes',cursive;
+
+    font-size:55px;
+
+}
+
+.welcome-box p{
+
+    margin:25px 0;
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+#startJourney{
+
+    padding:15px 40px;
+
+    border:none;
+
+    border-radius:40px;
+
+    background:#ff3b83;
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+#startJourney:hover{
+
+    transform:scale(1.05);
+
+}
+#letter{
+    display:none;
+    min-height:100vh;
+}
+
+#letter.show{
+    display:flex !important;
+    justify-content:center;
+    align-items:center;
+}
+
+.glass{
+    max-width:850px;
+    margin:auto;
+}
